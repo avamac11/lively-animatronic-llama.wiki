@@ -19,6 +19,9 @@ Basic codes and skills:
 > * mkdir - make new directory called ___
 > * echo - repeat back
 > * curl - urls
+> * mv - move from __ to __
+> * cd .. go back
+> * cd . in current
 
 "---
 name
