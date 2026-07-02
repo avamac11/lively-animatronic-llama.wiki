@@ -50,4 +50,6 @@ Tasks
 opencode agent create - creates new AI agent
 zip/unzip to move directories
 
- scp /mnt/c/Users/user/Downloads/file.pdf user@remote:/home/user/l
+scp /mnt/c/Users/user/Downloads/file.pdf user@remote:/home/user/l
+
+Visual studio to text edit move files, searchhh ssh remote and connect
