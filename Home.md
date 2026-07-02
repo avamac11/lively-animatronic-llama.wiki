@@ -34,22 +34,26 @@ description
 * This is at start of a skill and allows agent to decide if it needs this skill
 * Head/tail show first and last 10 lines of md file
 * @ - means read the file following symbol
-* clone - clones the repo
+* clone - clones the repo  
+
 
 How to write skill:
 * https://opencode.ai/docs/skills/#follow-length-rules 
 * https://www.skills.sh/docs/customize
-* https://dev.to/aiwithanton/how-to-create-custom-opencode-skills-step-by-step-guide-4ijd
+* https://dev.to/aiwithanton/how-to-create-custom-opencode-skills-step-by-step-guide-4ijd  
+
 
 Tasks 
 * Figure out best model for research (on opencode, claude, etc)
 * Add to AGENTS.md file to prefer using skills when applicable
-* How to apply AOP pathway to new unstudied molecules
+* How to apply AOP pathway to new unstudied molecules  
+
 
 
 opencode agent create - creates new AI agent
-zip/unzip to move directories
+zip/unzip to move directories  
+
 
 scp /mnt/c/Users/user/Downloads/file.pdf user@remote:/home/user/l
 
-Visual studio to text edit move files, searchhh ssh remote and connect
+Visual studio to text edit move files, search ssh remote and connect
