@@ -45,5 +45,9 @@ Tasks
 * Figure out best model for research (on opencode, claude, etc)
 * Add to AGENTS.md file to prefer using skills when applicable
 * How to apply AOP pathway to new unstudied molecules
-* Chose a license (MIT, BST)
 
+
+opencode agent create - creates new AI agent
+zip/unzip to move directories
+
+ scp /mnt/c/Users/user/Downloads/file.pdf user@remote:/home/user/l
