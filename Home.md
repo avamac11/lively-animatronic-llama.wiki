@@ -1,4 +1,7 @@
 Welcome to the lively-animatronic-llama wiki!
+
+***
+
 Basic codes and skills:
 * Git commands
 > * add - adds changes to staging area
@@ -22,6 +25,7 @@ Basic codes and skills:
 > * mv - move from __ to __
 > * cd .. go back
 > * cd . in current
+> * !(number) - calls this command line from history
 
 "---
 name
@@ -31,8 +35,11 @@ description
 * Head/tail show first and last 10 lines of md file
 * @ - means read the file following symbol
 * clone - clones the repo
-*
 
+How to write skill:
+* https://opencode.ai/docs/skills/#follow-length-rules 
+* https://www.skills.sh/docs/customize
+* https://dev.to/aiwithanton/how-to-create-custom-opencode-skills-step-by-step-guide-4ijd
 
 Tasks 
 * Figure out best model for research (on opencode, claude, etc)
