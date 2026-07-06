@@ -15,7 +15,8 @@ Not stressor specific, many stressors can figure same MIE
 * Adverse Outcome - Biological Change relevant for risk assessment, including human health effects, environmental impacts, survival of species/organisms
 * Molecular Initiating Event - Interaction between the chemical/stressor and molecular target (enzyme, DNA, receptor)
 * Key Event - molecular, cellular, tissue level biological change between above two events
-* Key Event Relationship - link between two KEs that affect each other
+* Key Event Relationship - link between two KEs that affect each other  
+* _**Quantitative Adverse Outcome Pathways**_ - integrates quantitative data and math models to describe events
 
 ## ADME - Absorption, Distribution, Metabolism, Excretion
 * Pharmokinetics - explain how body reacts with medicine from administration to removal
