@@ -14,11 +14,14 @@ A Proposed Path:
 
 Use graph-based reasoning opposed to single linear pathways.
 
+**_Topological sorting_** - sorting based on dependencies, finds possible paths  
+
 
 ## Possible Challenges
 * AOPs oftn qualitative, not quantitative
 * Cross-species predictability not always correct
 * AOP - Wiki is constantly changing
+* Maybe limiting possible questions from agentic AI?
 
 ## Papers/web sources
 AOPs, Toxicology, and approaches for identifying AOPs: https://onlinelibrary.wiley.com/doi/full/10.1002/etc.4124?msockid=2ac46bcefaff60b220c37f23fb3b61b8
