@@ -1,20 +1,16 @@
 ## Ideas
-From Purple: 
-* Chemical Layer — Standardize the molecule, generate descriptors/fingerprints
+Purple: 
 * MIE Prediction Layer — QSAR or ML models (e.g., random forest, XGBoost, MLP) trained on ChEMBL data to predict likely molecular initiating events 1
-* AOP Knowledge Graph Layer — Map predicted MIEs onto AOP-Wiki/AOP-DB entities 3
-* Graph Reasoning Layer — Traverse the AOP network (MIE → Key Events → Adverse Outcomes) using graph analytics 2
-* Explanation & Confidence Layer — Report ranked pathways with novelty detection and uncertainty scores 
 
 A Proposed Path:
 1. describe and analyze molecule, along with its environment
 2. predict interactions
-3. map interactions
+3. map interactions onto graph
 4. estimate ADMET
-5. AOP graph analysis
+5. AOP graph analysis - MIE → Key Events → Adverse Outcomes
 6. expand to AOP networks
 7. Rank candidate AOs
-8. Output explanation/possible outcomes
+8. Output explanation/possible outcomes/rank pathways
 
 Use graph-based reasoning opposed to single linear pathways.
 
@@ -23,3 +19,6 @@ Use graph-based reasoning opposed to single linear pathways.
 * AOPs oftn qualitative, not quantitative
 * Cross-species predictability not always correct
 * AOP - Wiki is constantly changing
+
+## Papers/web sources
+AOPs, Toxicology, and approaches for identifying AOPs: https://onlinelibrary.wiley.com/doi/full/10.1002/etc.4124?msockid=2ac46bcefaff60b220c37f23fb3b61b8
