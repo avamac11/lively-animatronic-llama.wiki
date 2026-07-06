@@ -18,11 +18,12 @@ Not stressor specific, many stressors can figure same MIE
 * Key Event Relationship - link between two KEs that affect each other  
 * _**Quantitative Adverse Outcome Pathways**_ - integrates quantitative data and math models to describe events
 
-## ADME - Absorption, Distribution, Metabolism, Excretion
+## ADME(T) - Absorption, Distribution, Metabolism, Excretion
 * Pharmokinetics - explain how body reacts with medicine from administration to removal
 * A - drug from administration site to circulation
 * D - movement through body, transport mechanism
 * M - chemical alteration of drug molecule, usually in liver by enzymes
 * E - drug and altered metabolites removed from body, eliminate via urine
+* T - Toxicity, what AOPS activated, what MIEs/KEs triggered
 Bioavailability - efficiency of these steps, fraction of dose that circulates and produces therapeutic effect
 * Low bioavailability = high dose needed = more excreted
