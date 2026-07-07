@@ -3,7 +3,7 @@ Purple:
 * MIE Prediction Layer — QSAR or ML models (e.g., random forest, XGBoost, MLP) trained on ChEMBL data to predict likely molecular initiating events 1
 
 A Proposed Path:
-1. describe and analyze molecule, along with its environment
+1. describe and analyze molecule, along with its environment, input from user
 2. predict interactions
 3. map interactions onto graph
 4. estimate ADMET
@@ -14,14 +14,15 @@ A Proposed Path:
 
 Use graph-based reasoning opposed to single linear pathways.
 
-**_Topological sorting_** - sorting based on dependencies, finds possible paths  
+* **_Topological sorting_** - sorting based on dependencies, finds possible paths  
+  * Possibly use to predict MIEs and pathways?
 
 
 ## Possible Challenges
-* AOPs oftn qualitative, not quantitative
+* AOPs often qualitative, not quantitative
 * Cross-species predictability not always correct
 * AOP - Wiki is constantly changing
-* Maybe limiting possible questions from agentic AI?
+* User information vs data/web sources, discrepencies
 
 ## Papers/web sources
 AOPs, Toxicology, and approaches for identifying AOPs: https://onlinelibrary.wiley.com/doi/full/10.1002/etc.4124?msockid=2ac46bcefaff60b220c37f23fb3b61b8
