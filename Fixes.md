@@ -8,3 +8,4 @@
 * Creating agents for specific skills/tasks
 * admet-scoring skill can always be updated with more properties to create more in depth analysis of molecules 
   * need to add license to the admet-scoring skill!!!!!
+* Probably need to split skills over ~250 lines into multiple, or trim down (admet-score)
