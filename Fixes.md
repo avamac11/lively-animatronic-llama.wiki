@@ -1,0 +1,1 @@
+How to install rdkit, pandas, etc without having opencode do it so its replicable
