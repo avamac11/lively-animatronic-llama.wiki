@@ -1,4 +1,8 @@
 * How to install rdkit, pandas, etc without having opencode do it so its replicable
+  * From cheminformatics: from rdkit import Chem
+    from rdkit.Chem import Descriptors, AllChem, Draw, Lipinski, DataStructs
+    from rdkit.Chem import rdMolDescriptors
+import pandas as pd
 * ADMET properties has its own skill to be used in parallel with the cheminformatics, which handles descriptors, scoring, comparisons
 * topological mapping could be used to visualize our predicted pathways, or give options
 * creating agents for specific skills/tasks
