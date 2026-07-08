@@ -26,6 +26,7 @@ Basic codes and skills:
 > * cd .. go back
 > * cd . in current
 > * !(number) - calls this command line from history
+> npx skills - installs skills package
 
 "---
 name
