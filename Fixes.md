@@ -6,3 +6,4 @@ import pandas as pd
 * ADMET properties has its own skill to be used in parallel with the cheminformatics, which handles descriptors, scoring, comparisons
 * topological mapping could be used to visualize our predicted pathways, or give options
 * creating agents for specific skills/tasks
+* admet-scoring skill can always be updated with more properties to create more in depth analysis of molecules
