@@ -4,3 +4,4 @@
   * This method reflected more accurate, descriptive results
   * ADMET-AI is using python code to run/access models that use graph neural networks, pattern-matching 
     * similar to topological maps? edges, nodes, etc
+* Now using API key to access AOP-WIKI, currently the api code is focused on MIES that apply to the admet-mie skill to convert between the two
