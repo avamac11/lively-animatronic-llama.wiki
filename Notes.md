@@ -1,0 +1,4 @@
+## ADMET TOXICOLOGY AGENT
+* First skill was built around hard coding python admet scores in. This was effective, but scores were not fully accurate, relied on limited parameters, and often did not reflect the real ADMET ranking. 
+* Created a new skill, originally trying to use an API to access admetSAR3.0, but there was no api so the suggested solution was to use the admet-ai and create a skill with that 
+  * This method reflected more accurate, descriptive results
