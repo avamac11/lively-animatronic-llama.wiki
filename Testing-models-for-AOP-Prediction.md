@@ -41,5 +41,6 @@
 * not the best at comparing directly, but indirectly gives comparisons/ good and bad about different chemicals
 
 
+
 # Summary
 All models could successfully use the orchestrator agent to call two other agents and produce comprehensive output. Olmo performed the tasks the fastest, no by a considerable time, but also had the least detailed, most hard to read output. All models and agents relied on the pubchem database, seems most useful, also very important for converting chemical names to SMILES format. For the most detailed analysis, I believe devstral to be the best, however for only AOP research, if ADMET scores do not need as much detail, Gemma is a great option. Gemma is also the easiest to follow I'd say for anyone more unfamiliar with technical terms, which makes me think it may be good at generating visuals?
