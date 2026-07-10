@@ -1,4 +1,5 @@
-# Devstral-small
+# MODELS
+## Devstral-small
 ### Detail
 * good summary and detailed, organized results
 * in depth analysis and reasoning is explained
@@ -12,7 +13,7 @@
 * Gave AOPS apply to both and specifically each chemical
 
 
-# Gemma
+## Gemma
 ### Detail
 * Displays thinking and to do steps, nice visual while waiting for it to process
 * Nice overall ADMET but no details unless prompted, then will display some more detail, but mostly how it correlates to AOPs
@@ -26,7 +27,7 @@
 * Compares AOPs and select important ADMET properties. 
 
 
-# Olmo
+## Olmo
 ### Detail
 * straightforward, no further explanations
 * not well formatted AOP, most concise
