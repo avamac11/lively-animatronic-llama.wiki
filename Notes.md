@@ -5,3 +5,13 @@
   * ADMET-AI is using python code to run/access models that use graph neural networks, pattern-matching 
     * similar to topological maps? edges, nodes, etc
 * Now using API key to access AOP-WIKI, currently the api code is focused on MIES that apply to the admet-mie skill to convert between the two
+
+
+Background in LangGraph
+* how orchestration happens here, write rules to update
+
+Questions
+* langgraph or other things
+* or opencode
+* Workflow orchestrators
+  * debug and robust
