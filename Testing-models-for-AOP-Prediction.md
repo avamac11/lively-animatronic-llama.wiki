@@ -47,4 +47,8 @@
 All models could successfully use the orchestrator agent to call two other agents and produce comprehensive output. Olmo performed the tasks the fastest, no by a considerable time, but also had the least detailed, most hard to read output. All models and agents relied on the pubchem database, seems most useful, also very important for converting chemical names to SMILES format. For the most detailed analysis, I believe devstral to be the best, however for only AOP research, if ADMET scores do not need as much detail, Gemma is a great option. Gemma is also the easiest to follow I'd say for anyone more unfamiliar with technical terms, which makes me think it may be good at generating visuals?
 
 ## Extra Notes
-After adding aop prediction on top of mie and admet scores, models ran much slower. Then topological maps were added and models evennn slower than that. Not sure if its the agent orchestration or skills or subagents. Further investigation, but not sure if runtime is that big of an issue.
+After adding aop prediction on top of mie and admet scores, models ran much slower. Then topological maps were added and models evennn slower than that. Not sure if runtime is that big of an issue.
+* On devstral model runtimes were:
+  * ADMET-mie tools 7min 29secs
+  * Aop-expert 10min 39 secs
+  * topological analysis got stuck in 
