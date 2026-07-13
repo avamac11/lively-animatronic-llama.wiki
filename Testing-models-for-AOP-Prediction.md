@@ -28,7 +28,8 @@ This model ran significantly slower than Gemma, I let it run for 45mins before c
 ### Comparisons
 * Compares AOPs and select important ADMET properties. 
 
-Did not finish To Do list until prompted, stopped halfway when asked to make a topological map
+Did not finish To Do list until prompted, stopped halfway when asked to make a topological map.
+Gemma can create a decent topological visual, however the visuals are not very in depth, and while it is the best visual, it is not very useful compared to the straight information.
 
 
 ## Olmo
