@@ -12,6 +12,8 @@
 * Table formatting and compares every ADMET property
 * Gave AOPS apply to both and specifically each chemical
 
+This model ran significantly slower than Gemma, I let it run for 45mins before cancelling and testing Gemma.
+
 
 ## Gemma
 ### Detail
