@@ -9,6 +9,7 @@ When to use
 * standalone data
 
 ## GraphRAG
+Uses graph structure for retrieval
 * structural layer, sensemaking
 * Uses LLM to extract chunks of entities (nodes), and relationships (edges)
 
