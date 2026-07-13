@@ -11,3 +11,11 @@ Connect LLM to own sources of data, reference own database
   * assemble components to specific task
 * Agents
   * allow LLM to interact with external APIs
+
+
+# LangGraph 
+Extension of LangChain, for more complex uses
+* Nodes and edges, relationships and multi-agent framework
+  * each node = task, edge = flow/execution
+    * Nodes: start gather sources, scrape context, evaluate, extract facts, generate report, end
+    * Stategraph - store different information for all of workflow
