@@ -18,4 +18,5 @@ Extension of LangChain, for more complex uses
   * each node = task, edge = flow/execution
     * Nodes: start gather sources, scrape context, evaluate, extract facts, generate report, end
 * Stategraph - store different information for all of workflow
+  * output of LLM calls
 
