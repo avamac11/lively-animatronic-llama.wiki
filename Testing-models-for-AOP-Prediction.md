@@ -28,6 +28,8 @@ This model ran significantly slower than Gemma, I let it run for 45mins before c
 ### Comparisons
 * Compares AOPs and select important ADMET properties. 
 
+Did not finish To Do list until prompted, stopped halfway when asked to make a topological map
+
 
 ## Olmo
 ### Detail
