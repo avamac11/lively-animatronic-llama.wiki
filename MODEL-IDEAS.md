@@ -29,5 +29,7 @@ AOPs, Toxicology, and approaches for identifying AOPs: https://onlinelibrary.wil
 
 # Graph Neural Network (GNN)
 Implement a GNN that the agents can pull information from, maybe this could be implemented with/as a wiki? Not entirely sure how that would look
-* LLM Wiki wil store all data from AOP wiki, ADMETAI, GNN outputs, markdown synthesis
+* LLM Wiki will store all data from AOP wiki, ADMETAI, GNN outputs, markdown synthesis
 * GNN can be used to expand the wiki, search the GNN when information is needed and store important details in the wiki
+  * Wiki can capture unknown interactions and format it so that the GNN can use it 
+* 
