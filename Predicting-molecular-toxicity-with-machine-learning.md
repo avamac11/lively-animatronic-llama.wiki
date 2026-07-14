@@ -64,6 +64,21 @@ Toxicity prediction has moved from structure-activity relationships (QSAR) to me
 
 Tools must be trained on unbiased data, validated, not a black box, and within its domain.
 
+## Integrating QSAR Modelling and deep learning
+https://www.nature.com/articles/s41573-023-00832-0
 
+Quantitative structure-activity relationship modelling - used in computer aided drug design
 
+Deep QSAR - applications involving deep learning and growth of databases
+* SMILES, molecular graphs, 2D/3D structures, learned embeddings
 
+New methods
+* Reinforcement learning
+* Quantum Computing
+
+Key Takeaways
+* New molecules must be similar to training data
+* Traditional QSAR still matters
+* Validation is a priority
+* Generative modeling is being used to model new drugs with specific properties
+* Do not want a black box model
