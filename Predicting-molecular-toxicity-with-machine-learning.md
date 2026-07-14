@@ -7,6 +7,8 @@ Learning models designed to process graph-structured data that **capture RELATIO
 * relationships = edges
 * Each node has its own vector, and can learn info from surrounding nodes, and can update using neural network
 
+Method agents can use to pull and store information, very good for evaluating relationships, which could be good for using new molecules.
+
 
 ## Graph Neural Network-Based Toxicity Prediction:
 https://www.mdpi.com/2305-6304/13/11/953
