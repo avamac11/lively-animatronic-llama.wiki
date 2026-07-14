@@ -26,3 +26,8 @@ Use graph-based reasoning opposed to single linear pathways.
 
 ## Papers/web sources
 AOPs, Toxicology, and approaches for identifying AOPs: https://onlinelibrary.wiley.com/doi/full/10.1002/etc.4124?msockid=2ac46bcefaff60b220c37f23fb3b61b8
+
+# Graph Neural Network (GNN)
+Implement a GNN that the agents can pull information from, maybe this could be implemented with/as a wiki? Not entirely sure how that would look
+* LLM Wiki wil store all data from AOP wiki, ADMETAI, GNN outputs, markdown synthesis
+* GNN can be used to expand the wiki, search the GNN when information is needed and store important details in the wiki
