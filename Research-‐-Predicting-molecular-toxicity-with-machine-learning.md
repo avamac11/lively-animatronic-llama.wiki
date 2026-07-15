@@ -84,3 +84,13 @@ Key Takeaways
 * Validation is a priority
 * Generative modeling is being used to model new drugs with specific properties
 * Do not want a black box model
+
+
+# Major ideas/terms
+## PBPK Models - predict ADMET using physiological and biochemical parameters
+* Organized by physiologically relevant compartments, like organs or tissues, that are described by mass balance differential equations.
+* Mechanistic and simulate different administration rates 
+
+## Knowledge Graphs
+* Nodes, Edges, properties/labels
+* Represent relationships from different sources, to integrate all data
