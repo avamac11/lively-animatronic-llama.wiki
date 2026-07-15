@@ -32,4 +32,8 @@ Implement a GNN that the agents can pull information from, maybe this could be i
 * LLM Wiki will store all data from AOP wiki, ADMETAI, GNN outputs, markdown synthesis
 * GNN can be used to expand the wiki, search the GNN when information is needed and store important details in the wiki
   * Wiki can capture unknown interactions and format it so that the GNN can use it 
-* 
+
+# How the current system operates for an example molecule, output directly from Gemma:
+"Structure-Based Property Prediction: The admet-mie agent analyzed the SMILES string of Daridorexant. It looked for structural alerts (pharmacophores). For example, the combination of high lipophilicity ($\text{LogP} > 4$) and basic nitrogen atoms is a classic "hERG pharmacophore" that frequently leads to potassium channel blockade.
+ADMET-AI Scoring: The agent utilized pretrained graph neural network models (from the admet-ai-scoring capability) to predict the probability of specific toxicities (hERG inhibition, DILI, CYP interactions) based on the molecule's topology.
+Knowledge-Based Expansion: Once the MIEs (like hERG blockade) were predicted, the aop-expert agent used domain knowledge of toxicology to map those MIEs to known biological sequences. The path from hERG $\rightarrow$ QT Prolongation $\rightarrow$ Arrhythmia is a well-established toxicological paradigm applied here to Daridorexant."
