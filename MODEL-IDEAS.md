@@ -33,6 +33,8 @@ Implement a GNN that the agents can pull information from, maybe this could be i
 * GNN can be used to expand the wiki, search the GNN when information is needed and store important details in the wiki
   * Wiki can capture unknown interactions and format it so that the GNN can use it 
 
+GNN is already being used for the ADMET-AI, which is a skill I implemented in order to calculate ADMET scores
+
 # How the current system operates for an example molecule, output directly from Gemma:
 "Structure-Based Property Prediction: The admet-mie agent analyzed the SMILES string of Daridorexant. It looked for structural alerts (pharmacophores). For example, the combination of high lipophilicity ($\text{LogP} > 4$) and basic nitrogen atoms is a classic "hERG pharmacophore" that frequently leads to potassium channel blockade.
 ADMET-AI Scoring: The agent utilized pretrained graph neural network models (from the admet-ai-scoring capability) to predict the probability of specific toxicities (hERG inhibition, DILI, CYP interactions) based on the molecule's topology.
