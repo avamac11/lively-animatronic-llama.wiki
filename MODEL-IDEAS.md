@@ -37,3 +37,6 @@ Implement a GNN that the agents can pull information from, maybe this could be i
 "Structure-Based Property Prediction: The admet-mie agent analyzed the SMILES string of Daridorexant. It looked for structural alerts (pharmacophores). For example, the combination of high lipophilicity ($\text{LogP} > 4$) and basic nitrogen atoms is a classic "hERG pharmacophore" that frequently leads to potassium channel blockade.
 ADMET-AI Scoring: The agent utilized pretrained graph neural network models (from the admet-ai-scoring capability) to predict the probability of specific toxicities (hERG inhibition, DILI, CYP interactions) based on the molecule's topology.
 Knowledge-Based Expansion: Once the MIEs (like hERG blockade) were predicted, the aop-expert agent used domain knowledge of toxicology to map those MIEs to known biological sequences. The path from hERG $\rightarrow$ QT Prolongation $\rightarrow$ Arrhythmia is a well-established toxicological paradigm applied here to Daridorexant."
+
+# Implementation of GNN into existing framework
+
