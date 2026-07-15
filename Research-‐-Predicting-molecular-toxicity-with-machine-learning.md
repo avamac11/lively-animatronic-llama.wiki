@@ -9,6 +9,8 @@ Learning models designed to process graph-structured data that **capture RELATIO
 
 Method agents can use to pull and store information, very good for evaluating relationships, which could be good for using new molecules.
 
+Update continuously, learning model
+
 
 ## Graph Neural Network-Based Toxicity Prediction:
 https://www.mdpi.com/2305-6304/13/11/953
@@ -92,5 +94,6 @@ Key Takeaways
 * Mechanistic and simulate different administration rates 
 
 ## Knowledge Graphs
+Typically used for set data?
 * Nodes, Edges, properties/labels
 * Represent relationships from different sources, to integrate all data
