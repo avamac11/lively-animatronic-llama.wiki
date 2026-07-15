@@ -1,4 +1,4 @@
-# MODELS
+# AI MODELS
 ## Devstral-small
 ### Detail
 * good summary and detailed, organized results
@@ -57,3 +57,12 @@ After adding aop prediction on top of mie and admet scores, models ran much slow
   * ADMET-mie tools 7min 29secs
   * Aop-expert 10min 39 secs
   * topological analysis got stuck in 
+
+
+# GENERAL SYSTEM MODELS
+## Testing molecules
+I had success creating structured ADMET scores and AOPs. The topological maps have been created and are decent, but not where I think they could be. Mostly formatting details and loss of some information, but with some tweaks the performance has improved. 
+* Testing on known molecules is very good, results make sense and are cohesive. 
+* Currently trying to test on lesser known/ tested small drug-like molecules, this is hard because it is hard to know what these drugs are. 
+  * Im curious to see how this system would work with a new molecule being researched, and if it could take in information about structure and chemistry to make a prediction and compare 
+    * I think this may be out of the current scope, but is a goal I have in mind. I will likely have to broaden the agents/ add more for the orchestrator to use. The current agents always prompt for the SMILES format, which could be hard to provide/find for a new molecule.
