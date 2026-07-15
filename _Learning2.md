@@ -1,1 +1,0 @@
-all of the documents of learning new systems
