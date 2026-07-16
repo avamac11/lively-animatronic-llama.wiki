@@ -78,3 +78,5 @@ Performed very well, I prefer to use this model so far, it is much better at vis
 ## Devstral
 Performed detailed analysis and good markdown summary, visualizations not on par with Gemma
 * Had trouble creating a pdf as well
+Very well put together comprehensive summary of results, formatted as a markdown file. 
+Probably better for analysis? Not by a significant amount however
