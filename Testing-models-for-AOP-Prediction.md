@@ -25,6 +25,8 @@ This model ran significantly slower than Gemma, I let it run for 45mins before c
 * Good quality AOP results, ADMET score not as comprehensive
 * Well formatted tables
 
+
+
 ### Comparisons
 * Compares AOPs and select important ADMET properties. 
 
@@ -66,3 +68,13 @@ I had success creating structured ADMET scores and AOPs. The topological maps ha
 * Currently trying to test on lesser known/ tested small drug-like molecules, this is hard because it is hard to know what these drugs are. 
   * Im curious to see how this system would work with a new molecule being researched, and if it could take in information about structure and chemistry to make a prediction and compare 
     * I think this may be out of the current scope, but is a goal I have in mind. I will likely have to broaden the agents/ add more for the orchestrator to use. The current agents always prompt for the SMILES format, which could be hard to provide/find for a new molecule.
+
+# TESTING FULL ANALYSIS
+
+## Gemma
+Performed very well, I prefer to use this model so far, it is much better at visualizations.
+* Markdown analysis is comprehensive generally equivalent to devstrals
+
+## Devstral
+Performed detailed analysis and good markdown summary, visualizations not on par with Gemma
+* Had trouble creating a pdf as well
