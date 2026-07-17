@@ -20,4 +20,4 @@ Extension of LangChain, for more complex uses
 * Stategraph - store different information for all of workflow
   * output of LLM calls
 * Implemented as a workflow, LLM Wiki would be a knowledge store
-
+* The admet-ai skill I have already is a graphing neural network
