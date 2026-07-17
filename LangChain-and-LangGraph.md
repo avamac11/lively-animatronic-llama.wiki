@@ -19,4 +19,5 @@ Extension of LangChain, for more complex uses
     * Nodes: start gather sources, scrape context, evaluate, extract facts, generate report, end
 * Stategraph - store different information for all of workflow
   * output of LLM calls
+* Implemented as a workflow, LLM Wiki would be a knowledge store
 
