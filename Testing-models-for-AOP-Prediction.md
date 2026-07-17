@@ -80,3 +80,4 @@ Performed detailed analysis and good markdown summary, visualizations not on par
 * Had trouble creating a pdf as well
 Very well put together comprehensive summary of results, formatted as a markdown file. 
 Probably better for analysis? Not by a significant amount however
+* Devstral has produced thought out analyses, but they are overly specific to a project. For example, it adds emojis, project timeline, achievements, etc
