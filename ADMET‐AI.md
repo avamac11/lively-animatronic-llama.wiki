@@ -1,0 +1,1 @@
+Admet-ai is located in the venv directory within lively-llama. This directory contains all necessary python packages and installation from the original repo. The admet-ai-scoring skill was created to access and use these python files.
