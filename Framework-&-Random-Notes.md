@@ -67,6 +67,7 @@ Why this is better:
 - Consistency: The LLM is forced to follow the schema, which makes the expand_and_prune_node logic (like max(candidates)) actually work.
 
 # IMPORTANT 
+For similarity scoring in ADMET_node implement new skill to achieve this
 How the Hybrid Workflow would look:
 1. RDKit Skill: Calculates a hard Tanimoto Similarity score (Structural Similarity).
 2. LLM Analyst: Reviews the ADMET profiles and assigns a Functional Similarity score (Property Similarity).
