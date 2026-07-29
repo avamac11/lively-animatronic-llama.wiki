@@ -35,5 +35,5 @@ candidtaes map KEs to compounds
 
 way to move between steps depends on current state
 
-<img width="5712" height="3213" alt="image" src="https://github.com/user-attachments/assets/77beaadf-7d11-4e6d-b751-6ba4803e9405" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/77beaadf-7d11-4e6d-b751-6ba4803e9405" />
 
