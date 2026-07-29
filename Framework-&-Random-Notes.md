@@ -52,17 +52,23 @@ class CandidateList(BaseModel):
     candidates: List[Dict[str, Any]] = Field(description="List of compounds with similarity and type")
 2. Bind the Schema to the LLM
 Instead of using llm.invoke, you create a "structured" version of the LLM for that specific task:
-# Create an LLM that only speaks in MIE_Result format
+### Create an LLM that only speaks in MIE_Result format
 structured_llm = llm.with_structured_output(MIE_Result)
 
-# Now the response is a Python object, NOT a string
+### Now the response is a Python object, NOT a string
 response = structured_llm.invoke([SystemMessage(content=prompt), HumanMessage(content=chemical)])
 
-# Now you can access the data directly without parsing text!
+### Now you can access the data directly without parsing text!
 state["MIE"] = response.mie_name 
 state["confidence_score"] = response.confidence
 Why this is better:
 - No more regex or splitting strings: You don't have to worry about the LLM saying "Here is the result: Protein Binding". You get exactly "Protein Binding".
 - Type Safety: You are guaranteed that confidence is a float and mie_name is a string.
 - Consistency: The LLM is forced to follow the schema, which makes the expand_and_prune_node logic (like max(candidates)) actually work.
+
+# IMPORTANT 
+How the Hybrid Workflow would look:
+1. RDKit Skill: Calculates a hard Tanimoto Similarity score (Structural Similarity).
+2. LLM Analyst: Reviews the ADMET profiles and assigns a Functional Similarity score (Property Similarity).
+3. Orchestrator: Averages the two scores for a final "Confidence Score."
 
