@@ -37,3 +37,32 @@ way to move between steps depends on current state
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/77beaadf-7d11-4e6d-b751-6ba4803e9405" />
 
+To fix the "Simplified Parsing" issue, you should use Structured Output. Instead of getting a raw string from the LLM and hoping it's just the MIE name, you define a Pydantic Model (a schema) and tell the LLM it must return data in that exact format.
+Here is how to implement it:
+1. Define the Schemas
+At the top of your file, you would define what a "Candidate" or an "MIE result" looks like:
+from pydantic import BaseModel, Field
+
+class MIE_Result(BaseModel):
+    mie_name: str = Field(description="The name of the Molecular Initiating Event")
+    confidence: float = Field(description="Confidence score from 0 to 1")
+    reasoning: str = Field(description="Brief explanation for this MIE")
+
+class CandidateList(BaseModel):
+    candidates: List[Dict[str, Any]] = Field(description="List of compounds with similarity and type")
+2. Bind the Schema to the LLM
+Instead of using llm.invoke, you create a "structured" version of the LLM for that specific task:
+# Create an LLM that only speaks in MIE_Result format
+structured_llm = llm.with_structured_output(MIE_Result)
+
+# Now the response is a Python object, NOT a string
+response = structured_llm.invoke([SystemMessage(content=prompt), HumanMessage(content=chemical)])
+
+# Now you can access the data directly without parsing text!
+state["MIE"] = response.mie_name 
+state["confidence_score"] = response.confidence
+Why this is better:
+- No more regex or splitting strings: You don't have to worry about the LLM saying "Here is the result: Protein Binding". You get exactly "Protein Binding".
+- Type Safety: You are guaranteed that confidence is a float and mie_name is a string.
+- Consistency: The LLM is forced to follow the schema, which makes the expand_and_prune_node logic (like max(candidates)) actually work.
+
