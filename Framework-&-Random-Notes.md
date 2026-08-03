@@ -73,3 +73,51 @@ How the Hybrid Workflow would look:
 2. LLM Analyst: Reviews the ADMET profiles and assigns a Functional Similarity score (Property Similarity).
 3. Orchestrator: Averages the two scores for a final "Confidence Score."
 
+
+OUTPUT OF LANGGRAPH
+Enter the name of the chemical: toluene
+Starting workflow execution...
+Processing chemical: toluene
+Workflow completed!
+Pathway length: 6
+Final confidence score: 0.80
+Termination reason: Adverse Outcome (AO) 'Tissue necrosis' has been reached, completing the AOP pathway.
+
+=== AOP PATHWAY ===
+1. Oxidative stress via metabolic activation [MIE] score=0.85
+2. Increased production of reactive oxygen species [KE] score=0.9
+3. Lipid peroxidation [KE] score=0.8
+4. Mitochondrial dysfunction [KE] score=0.8
+5. Cell death [KE] score=0.8
+6. Tissue necrosis [AO] score=0.8
+
+=== FINAL AO STATUS ===
+Enter the name of the chemical: toluene
+Starting workflow execution...
+Processing chemical: toluene
+Workflow completed!
+Pathway length: 6
+Final confidence score: 0.80
+Termination reason: Adverse Outcome (AO) 'Tissue necrosis' has been reached, completing the AOP pathway.
+
+=== AOP PATHWAY ===
+1. Oxidative stress via metabolic activation [MIE] score=0.85
+2. Increased production of reactive oxygen species [KE] score=0.9
+3. Lipid peroxidation [KE] score=0.8
+4. Mitochondrial dysfunction [KE] score=0.8
+5. Cell death [KE] score=0.8
+6. Tissue necrosis [AO] score=0.8
+
+=== FINAL AO STATUS ===
+Final confidence score: 0.80
+Termination reason: Adverse Outcome (AO) 'Tissue necrosis' has been reached, completing the AOP pathway.
+1. Oxidative stress via metabolic activation [MIE] score=0.85
+2. Increased production of reactive oxygen species [KE] score=0.9
+3. Lipid peroxidation [KE] score=0.8
+4. Mitochondrial dysfunction [KE] score=0.8
+5. Cell death [KE] score=0.8
+6. Tissue necrosis [AO] score=0.8
+AO reached: True
+Termination reason: Adverse Outcome (AO) 'Tissue necrosis' has been reached, completing the AOP pathway.
+Final event: Tissue necrosis
+Final event type: AO
