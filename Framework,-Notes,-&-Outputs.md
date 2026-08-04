@@ -121,3 +121,44 @@ AO reached: True
 Termination reason: Adverse Outcome (AO) 'Tissue necrosis' has been reached, completing the AOP pathway.
 Final event: Tissue necrosis
 Final event type: AO
+
+
+
+For aspirin new confidence scoring etc:
+Processing chemical: aspirin
+
+Workflow completed in 215.43 seconds!
+Pathway length: 4
+Final confidence score: 0.94
+Uncertainty: 0.06
+Decision risk: low
+Termination reason: Adverse Outcome reached
+
+=== AOP PATHWAY ===
+1. COX-1/COX-2 Inhibition [MIE] score=0.95
+2. Decreased Prostaglandin Synthesis [KE] score=0.98
+3. Decreased gastric mucus production [KE] score=0.9
+4. Gastric Ulceration [AO] score=0.95
+
+=== CONFIDENCE BREAKDOWN ===
+mie_foundation: 0.950
+pathway_confidence: 0.940
+similarity_consistency: 0.950
+reasoning_quality: 0.950
+pathway_length_penalty: 0.900
+weights: {'mie_foundation': 0.3, 'pathway_confidence': 0.4, 'similarity_consistency': 0.15, 'reasoning_quality': 0.1, 'pathway_length': 0.05}
+
+=== FINAL AO STATUS ===
+AO reached: True
+Next action: branch
+Decision reason: The pathway for gastrointestinal irritation is now complete, reaching the Adverse Outcome of Gastric Ulceration. However, the target ADMET profile also contains a 'platelet_aggregation_inhibition' liability, necessitating a branch to address the remaining candidates.
+
+=== ADMET PROPERTIES ===
+molecular_weight: 180.16
+logP: 1.19
+h_bond_donors: 1
+h_bond_acceptors: 4
+solubility: moderate
+Liabilities: gastrointestinal_irritation, platelet_aggregation_inhibition
+Final event: Gastric Ulceration
+Final event type: AO
