@@ -234,3 +234,30 @@ solubility: high
 Liabilities: high_clearance, low_oral_bioavailability
 Final event: Anaphylaxis
 Final event type: AO
+
+### Pinaverium Also no correct output
+Processing chemical: pinaverium
+
+Workflow completed in 18.47 seconds!
+Pathway length: 0
+Final confidence score: 0.00
+Uncertainty: 0.00
+Decision risk: medium
+Termination reason: No candidates generated
+
+=== AOP PATHWAY ===
+
+=== CONFIDENCE BREAKDOWN ===
+
+=== FINAL AO STATUS ===
+AO reached: False
+Next action: terminate
+Decision reason: 
+
+=== ADMET PROPERTIES ===
+molecular_weight: 472.6
+logP: 2.1
+h_bond_donors: 0
+h_bond_acceptors: 5
+tpsa: 55.3
+Liabilities: low_oral_bioavailability, poor_membrane_permeability
