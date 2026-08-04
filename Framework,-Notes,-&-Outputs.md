@@ -162,3 +162,32 @@ solubility: moderate
 Liabilities: gastrointestinal_irritation, platelet_aggregation_inhibition
 Final event: Gastric Ulceration
 Final event type: AO
+
+
+### Daridorexant did not finish?
+Processing chemical: daridorexant
+
+Workflow completed in 19.93 seconds!
+Pathway length: 0
+Final confidence score: 0.00
+Uncertainty: 0.00
+Decision risk: medium
+Termination reason: No candidates generated
+
+=== AOP PATHWAY ===
+
+=== CONFIDENCE BREAKDOWN ===
+
+=== FINAL AO STATUS ===
+AO reached: False
+Next action: terminate
+Decision reason: 
+
+=== ADMET PROPERTIES ===
+molecular_weight: 414.5
+logP: 3.8
+h_bond_donors: 1
+h_bond_acceptors: 5
+tpsa: 55.1
+solubility: moderate
+Liabilities: CYP3A4 substrate, Moderate lipophilicity
