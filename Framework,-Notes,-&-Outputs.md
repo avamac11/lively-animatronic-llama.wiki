@@ -191,3 +191,46 @@ h_bond_acceptors: 5
 tpsa: 55.1
 solubility: moderate
 Liabilities: CYP3A4 substrate, Moderate lipophilicity
+
+
+### Penicillin
+Processing chemical: penicillin
+
+Workflow completed in 424.94 seconds!
+Pathway length: 6
+Final confidence score: 0.91
+Uncertainty: 0.09
+Decision risk: low
+Termination reason: The pathway has successfully reached a documented Adverse Outcome (Anaphylaxis) with high confidence and scientific consistency based on the provided AOP-Wiki evidence.
+
+=== AOP PATHWAY ===
+1. Haptenization of endogenous proteins [MIE] score=0.85
+2. Increased presentation of hapten-protein complexes by MHC class II [KE] score=0.9
+3. Activation of T-cells [KE] score=0.9
+4. Production of IgE antibodies [KE] score=0.9
+5. Degranulation of mast cells and basophils [KE] score=0.9
+6. Anaphylaxis [AO] score=0.95
+
+=== CONFIDENCE BREAKDOWN ===
+mie_foundation: 0.850
+pathway_confidence: 0.900
+similarity_consistency: 1.000
+reasoning_quality: 0.900
+pathway_length_penalty: 1.000
+weights: {'mie_foundation': 0.3, 'pathway_confidence': 0.4, 'similarity_consistency': 0.15, 'reasoning_quality': 0.1, 'pathway_length': 0.05}
+
+=== FINAL AO STATUS ===
+AO reached: True
+Next action: terminate
+Decision reason: The sequence from MIE (Haptenization) through the KEs (MHC presentation, T-cell activation, IgE production, and mast cell degranulation) to the AO (Anaphylaxis) is complete and logically consistent.
+
+=== ADMET PROPERTIES ===
+molecular_weight: 334.4
+logP: -0.7
+h_bond_donors: 2
+h_bond_acceptors: 6
+tpsa: 114.3
+solubility: high
+Liabilities: high_clearance, low_oral_bioavailability
+Final event: Anaphylaxis
+Final event type: AO
